@@ -1,0 +1,197 @@
+<mjml>
+  <mj-head>
+    <mj-title>Reset Your Password</mj-title>
+    <mj-preview>Reset your password using the link or OTP below</mj-preview>
+    <mj-attributes>
+      <mj-all
+        font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+      ></mj-all>
+      <mj-text
+        font-weight="400"
+        font-size="16px"
+        color="#000000"
+        line-height="24px"
+        font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+      ></mj-text>
+    </mj-attributes>
+    <mj-style inline="inline">
+      .verification-btn:hover { transform: translateY(-2px) !important; }
+      .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2
+      100%) !important; }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#f4f7fa">
+    <!-- Header -->
+    <mj-section background-color="#667eea" padding="0">
+      <mj-column>
+        <mj-spacer height="40px" />
+        <mj-text
+          align="center"
+          color="#ffffff"
+          font-size="28px"
+          font-weight="bold"
+          line-height="36px"
+        >
+          Password Reset Request
+        </mj-text>
+        <mj-spacer height="20px" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Main content -->
+    <mj-section background-color="#ffffff" padding="40px 25px">
+      <mj-column>
+        <!-- Illustration -->
+        <mj-image
+          width="200px"
+          src="https://cdn-icons-png.flaticon.com/512/747/747305.png"
+          alt="Reset Password"
+          align="center"
+          padding="0 0 30px 0"
+        />
+
+        <!-- Heading -->
+        <mj-text
+          align="center"
+          font-size="24px"
+          font-weight="600"
+          color="#2d3748"
+          line-height="32px"
+          padding="0 0 20px 0"
+        >
+          Reset Your Password
+        </mj-text>
+
+        <!-- Message -->
+        <mj-text
+          align="center"
+          font-size="16px"
+          color="#4a5568"
+          line-height="24px"
+          padding="0 0 30px 0"
+        >
+          We received a request to reset your account password. Use the button
+          below or the OTP code provided to set a new password.
+        </mj-text>
+
+        <!-- Reset button -->
+        <mj-button
+          background-color="#667eea"
+          color="#ffffff"
+          font-size="16px"
+          font-weight="600"
+          border-radius="8px"
+          padding="15px 30px"
+          align="center"
+          css-class="verification-btn"
+          href="{{reset_url}}"
+        >
+          Reset Password
+        </mj-button>
+
+        <mj-spacer height="30px" />
+
+        <!-- OTP -->
+        <mj-text
+          align="center"
+          font-size="16px"
+          color="#4a5568"
+          line-height="24px"
+          padding="0 0 15px 0"
+        >
+          Or, use this One-Time Password (OTP):
+        </mj-text>
+        <mj-text
+          align="center"
+          font-size="28px"
+          font-weight="bold"
+          color="#2d3748"
+          padding="10px 0 30px 0"
+          letter-spacing="5px"
+        >
+          {{OTP_CODE}}
+        </mj-text>
+
+        <!-- Alternative method -->
+        <mj-text
+          align="center"
+          font-size="14px"
+          color="#718096"
+          line-height="20px"
+          padding="0 0 15px 0"
+        >
+          If the button doesn’t work, copy and paste this link in your browser:
+        </mj-text>
+
+        <mj-text
+          align="center"
+          font-size="14px"
+          color="#667eea"
+          line-height="20px"
+          padding="0 0 30px 0"
+        >
+          <a
+            href="{{reset_url}}"
+            style="
+              color: #667eea;
+              text-decoration: underline;
+              word-break: break-all;
+            "
+          >
+            {{reset_url}}
+          </a>
+        </mj-text>
+
+        <!-- Security Notice -->
+        <mj-section
+          background-color="#f7fafc"
+          border-radius="8px"
+          padding="20px"
+        >
+          <mj-column>
+            <mj-text
+              align="center"
+              font-size="14px"
+              color="#4a5568"
+              line-height="20px"
+            >
+              <strong>🔒 Security Notice:</strong> This link and OTP will expire
+              in 15 minutes. If you didn’t request a password reset, please
+              ignore this email.
+            </mj-text>
+          </mj-column>
+        </mj-section>
+      </mj-column>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-section background-color="#2d3748" padding="30px 25px">
+      <mj-column>
+        <mj-text
+          align="center"
+          color="#a0aec0"
+          font-size="14px"
+          line-height="20px"
+          padding="0 0 15px 0"
+        >
+          Need help? Contact our support team at
+          <a
+            href="mailto:support@yourcompany.com"
+            style="color: #667eea; text-decoration: none"
+            >support@yourcompany.com</a
+          >
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#718096"
+          font-size="12px"
+          line-height="18px"
+        >
+          © 2025 Your Company. All rights reserved.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

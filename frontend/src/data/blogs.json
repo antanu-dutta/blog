@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "The Rise of AI in Everyday Life",
+    "description": "Artificial Intelligence is no longer science fiction. From chatbots to smart homes, it is shaping our daily experiences.",
+    "author": "Antanu Dutta",
+    "category": "AI",
+    "publishedAt": "2025-09-10",
+    "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop",
+    "content": "AI has rapidly integrated into various industries, revolutionizing healthcare, education, transportation, and communication..."
+  },
+  {
+    "id": 2,
+    "title": "Breaking Down the Latest Tech News",
+    "description": "Stay updated with the most important technology updates happening this week across the globe.",
+    "author": "Sarah Khan",
+    "category": "News",
+    "publishedAt": "2025-09-08",
+    "thumbnail": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&h=400&fit=crop",
+    "content": "From Apple's latest iPhone announcement to advancements in 5G networks, the tech world has been buzzing with updates..."
+  },
+  {
+    "id": 3,
+    "title": "Politics in the Digital Age",
+    "description": "How social media and big data are influencing political campaigns around the world.",
+    "author": "James Patel",
+    "category": "Politics",
+    "publishedAt": "2025-09-05",
+    "thumbnail": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a08b?w=600&h=400&fit=crop",
+    "content": "The influence of digital tools in politics is undeniable. Data analytics and targeted ads have transformed election strategies..."
+  },
+  {
+    "id": 4,
+    "title": "Top 10 Programming Languages in 2025",
+    "description": "Discover which programming languages are dominating the industry this year.",
+    "author": "Neha Verma",
+    "category": "Technology",
+    "publishedAt": "2025-09-02",
+    "thumbnail": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&h=400&fit=crop",
+    "content": "Python continues to hold its ground while Rust and Go are gaining popularity in backend systems..."
+  },
+  {
+    "id": 5,
+    "title": "The Future of Online Education",
+    "description": "Remote learning has changed forever. Let's explore how online education will evolve.",
+    "author": "Rajesh Kumar",
+    "category": "Education",
+    "publishedAt": "2025-08-29",
+    "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
+    "content": "With the growth of AI tutors and VR classrooms, online education is becoming more immersive and accessible..."
+  },
+  {
+    "id": 6,
+    "title": "AI in Healthcare: A Game Changer",
+    "description": "From diagnosis to treatment, AI is revolutionizing the healthcare industry.",
+    "author": "Maya Singh",
+    "category": "AI",
+    "publishedAt": "2025-08-25",
+    "thumbnail": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=600&h=400&fit=crop",
+    "content": "AI-powered diagnostics are helping doctors detect diseases early, saving lives and reducing costs..."
+  },
+  {
+    "id": 7,
+    "title": "Tech Giants vs Startups",
+    "description": "Why small startups are giving tough competition to tech giants in 2025.",
+    "author": "Arjun Mehta",
+    "category": "News",
+    "publishedAt": "2025-08-22",
+    "thumbnail": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=400&fit=crop",
+    "content": "While big companies dominate the market, innovative startups are finding niche solutions..."
+  },
+  {
+    "id": 8,
+    "title": "The Impact of Fake News on Democracy",
+    "description": "Fake news is spreading faster than ever. What can be done to stop it?",
+    "author": "Emily Johnson",
+    "category": "Politics",
+    "publishedAt": "2025-08-20",
+    "thumbnail": "https://images.unsplash.com/photo-1586339949916-3e9457bef6d3?w=600&h=400&fit=crop",
+    "content": "Misinformation campaigns are becoming more sophisticated, challenging governments worldwide..."
+  },
+  {
+    "id": 9,
+    "title": "Blockchain Beyond Cryptocurrency",
+    "description": "Discover real-world applications of blockchain in 2025.",
+    "author": "David Lee",
+    "category": "Technology",
+    "publishedAt": "2025-08-18",
+    "thumbnail": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&h=400&fit=crop",
+    "content": "Blockchain is now being used in supply chains, voting systems, and healthcare records..."
+  },
+  {
+    "id": 10,
+    "title": "Education in the Age of AI Tutors",
+    "description": "AI tutors are transforming how students learn at their own pace.",
+    "author": "Priya Sharma",
+    "category": "Education",
+    "publishedAt": "2025-08-15",
+    "thumbnail": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600&h=400&fit=crop",
+    "content": "AI tutors analyze students' strengths and weaknesses to provide personalized lessons..."
+  },
+  {
+    "id": 11,
+    "title": "AI and Creativity: Can Machines Create Art?",
+    "description": "Exploring whether AI-generated art can truly be considered creativity.",
+    "author": "John Smith",
+    "category": "AI",
+    "publishedAt": "2025-08-12",
+    "thumbnail": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=600&h=400&fit=crop",
+    "content": "AI art tools are producing paintings, music, and literature. But do they count as real creativity?"
+  },
+  {
+    "id": 12,
+    "title": "Weekly Tech Roundup",
+    "description": "A quick summary of the top tech headlines you need to know.",
+    "author": "Sophia Davis",
+    "category": "News",
+    "publishedAt": "2025-08-10",
+    "thumbnail": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=400&fit=crop",
+    "content": "This week saw new breakthroughs in quantum computing and updates in global tech regulations..."
+  },
+  {
+    "id": 13,
+    "title": "The Role of Youth in Politics",
+    "description": "Young leaders are stepping up and changing political landscapes.",
+    "author": "Ravi Menon",
+    "category": "Politics",
+    "publishedAt": "2025-08-08",
+    "thumbnail": "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=600&h=400&fit=crop",
+    "content": "With increasing awareness, more young people are entering politics to bring about real change..."
+  },
+  {
+    "id": 14,
+    "title": "The Metaverse: Hype or Reality?",
+    "description": "Is the metaverse here to stay, or just another tech trend?",
+    "author": "Ayesha Khan",
+    "category": "Technology",
+    "publishedAt": "2025-08-05",
+    "thumbnail": "https://images.unsplash.com/photo-1592478411213-6153e4ebc696?w=600&h=400&fit=crop",
+    "content": "Big tech companies are heavily investing in the metaverse, but challenges remain..."
+  },
+  {
+    "id": 15,
+    "title": "How AI is Changing Classrooms",
+    "description": "AI-powered systems are enhancing both teaching and learning experiences.",
+    "author": "Michael Brown",
+    "category": "Education",
+    "publishedAt": "2025-08-02",
+    "thumbnail": "https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=600&h=400&fit=crop",
+    "content": "From grading assignments to personalized lessons, AI is helping teachers save time..."
+  },
+  {
+    "id": 16,
+    "title": "AI and the Future of Jobs",
+    "description": "Will AI take over jobs or create new opportunities?",
+    "author": "Sneha Reddy",
+    "category": "AI",
+    "publishedAt": "2025-07-30",
+    "thumbnail": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&h=400&fit=crop",
+    "content": "Automation is replacing repetitive jobs, but creating new opportunities in AI development..."
+  },
+  {
+    "id": 17,
+    "title": "Global Tech Policy Changes",
+    "description": "Governments are introducing stricter rules for AI and data privacy.",
+    "author": "Lucas Martin",
+    "category": "News",
+    "publishedAt": "2025-07-28",
+    "thumbnail": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=400&fit=crop",
+    "content": "Countries worldwide are debating AI ethics, data protection, and privacy issues..."
+  },
+  {
+    "id": 18,
+    "title": "Women in Politics: Breaking Barriers",
+    "description": "Women leaders are reshaping governments and inspiring change.",
+    "author": "Anjali Gupta",
+    "category": "Politics",
+    "publishedAt": "2025-07-25",
+    "thumbnail": "https://images.unsplash.com/photo-1594736797933-d0d3ac80c6c1?w=600&h=400&fit=crop",
+    "content": "More women are being elected to leadership roles, changing traditional power structures..."
+  },
+  {
+    "id": 19,
+    "title": "Top Gadgets of 2025",
+    "description": "A look at the coolest gadgets launched this year.",
+    "author": "Mark Wilson",
+    "category": "Technology",
+    "publishedAt": "2025-07-22",
+    "thumbnail": "https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=600&h=400&fit=crop",
+    "content": "From foldable phones to smart glasses, 2025 has introduced some exciting gadgets..."
+  },
+  {
+    "id": 20,
+    "title": "Online Education Platforms Compared",
+    "description": "Which platform is best for your learning goals in 2025?",
+    "author": "Ishita Bose",
+    "category": "Education",
+    "publishedAt": "2025-07-20",
+    "thumbnail": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&h=400&fit=crop",
+    "content": "Coursera, Udemy, and other platforms are offering unique features for learners worldwide..."
+  }
+]
