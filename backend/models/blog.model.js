@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import mongoosePaginate from "mongoose-paginate-v2";
 
 const blogSchema = new mongoose.Schema(
   {
@@ -8,11 +9,13 @@ const blogSchema = new mongoose.Schema(
     tags: [String],
     image: { type: String, default: "" },
     views: { type: Number, default: 0 },
-    likes: { type: Number, default: 0 },
+    likes: [{ type: mongoose.Schema.Types.ObjectId, ref: "User", default: [] }],
     comments: [
       {
-        user: mongoose.Schema.Types.ObjectId, // you can also store userId if you have users
-        ref: "User",
+        user: {
+          type: mongoose.Schema.Types.ObjectId,
+          ref: "User",
+        },
         text: String,
         date: { type: Date, default: Date.now },
       },
@@ -31,4 +34,8 @@ const blogSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-export default mongoose.model("Blog", blogSchema);
+blogSchema.plugin(mongoosePaginate);
+
+const Blog = mongoose.model("Blog", blogSchema);
+
+export default Blog;

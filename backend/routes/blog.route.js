@@ -1,12 +1,18 @@
 import express from "express";
-import {} from "../controllers/blog.controller.js";
+import {
+  createBlog,
+  deleteBlog,
+  getBlogs,
+  updateBlog,
+} from "../controllers/blog.controller.js";
+import { authMiddleware } from "../middlewares/auth.middleware.js";
+import { uploads } from "../middlewares/upload.middleware.js";
 
 const router = express.Router();
 
-// router.get("/", getBlogs);
-// router.get("/:id", getBlogById);
-// router.post("/", createBlog);
-// router.put("/:id", updateBlog);
-// router.delete("/:id", deleteBlog);
+router.post("/create", authMiddleware, uploads.single("image"), createBlog);
+router.get("/blogs", authMiddleware, getBlogs);
+router.put("/update/:id", authMiddleware, updateBlog);
+router.delete("/delete/:id", authMiddleware, deleteBlog);
 
 export default router;

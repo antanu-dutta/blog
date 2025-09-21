@@ -2,11 +2,41 @@ import React, { useState } from "react";
 import Container from "../components/Container";
 import { FaGoogle, FaGithub } from "react-icons/fa";
 import { Eye, EyeOff } from "lucide-react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
+import { useAuth } from "../context/AuthContext";
+import { loginSchema } from "../validators/login.validators";
+import WaveLoader from "../loaders/WaveLoader";
+import toast from "react-hot-toast";
 
 const Login = () => {
   const [formData, setFormData] = useState({ email: "", password: "" });
+  const [error, setError] = useState(null);
+  const [loading, setLoading] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
+  const navigate = useNavigate();
+  const { login, setUser } = useAuth();
+
+  const handleLogin = async () => {
+    try {
+      const parsed = loginSchema.safeParse(formData);
+      if (!parsed.success) return setError(parsed?.error?.issues?.[0].message);
+      setLoading(true);
+      const response = await login(formData);
+      if (!response.success) {
+        setLoading(false);
+        return setError(response.message);
+      }
+      setUser(response.data.user);
+      toast.success(response?.message);
+
+      return navigate("/");
+    } catch (error) {
+      console.error(error);
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
     <div className="min-h-[calc(100vh-80px)] flex items-center justify-center bg-gray-50 px-4">
       <Container className="flex justify-center w-full">
@@ -72,12 +102,17 @@ const Login = () => {
             </a>
           </div>
 
+          {error && (
+            <p className="text-sm mb-6 text-red-500 tracking-wider">{error}</p>
+          )}
+
           {/* Button */}
           <button
+            onClick={handleLogin}
             type="button"
-            className="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-md transition duration-300"
+            className="w-full py-3 flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-md transition duration-300"
           >
-            Login
+            {!loading ? "  Login" : <WaveLoader />}
           </button>
 
           {/* Divider */}

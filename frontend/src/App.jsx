@@ -12,6 +12,7 @@ import Profile from "./pages/Profile";
 import DashboardHome from "./pages/DashboardHome";
 import AddBlogs from "./pages/AddBlogs";
 import Blogs from "./pages/Blogs";
+import { Toaster } from "react-hot-toast";
 
 const App = () => {
   const location = useLocation();
@@ -22,7 +23,7 @@ const App = () => {
   return (
     <>
       {!hideLayout && <Header />}
-
+      <Toaster />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />

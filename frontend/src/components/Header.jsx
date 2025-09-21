@@ -2,9 +2,11 @@ import React, { useState } from "react";
 import { LayoutDashboard, Lock, LockIcon } from "lucide-react";
 import { NavLink } from "react-router-dom";
 import Container from "./Container";
+import { useAuth } from "../context/AuthContext";
 
 const Header = () => {
-  const [user, setUser] = useState(true);
+  // const [user, setUser] = useState(false);
+  const { user } = useAuth();
   return (
     <header className="shadow-primary bg-white">
       <Container>

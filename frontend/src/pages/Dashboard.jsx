@@ -9,7 +9,6 @@ import {
   Newspaper,
 } from "lucide-react";
 import { Link, Outlet } from "react-router-dom";
-import profilePic from "../../../../../1671550582278.jpg";
 
 const Dashboard = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -26,11 +25,7 @@ const Dashboard = () => {
         <div className="p-6 border-b flex items-center justify-center w-full gap-6">
           {/* <h2 className="text-2xl font-bold text-blue-600">Dashboard</h2> */}
           <div className="w-[50px] h-[50px] rounded-full overflow-hidden">
-            <img
-              src={profilePic}
-              className="w-full h-full object-cover"
-              alt=""
-            />
+            <img src={null} className="w-full h-full object-cover" alt="" />
           </div>
           <p>Antanu Dutta</p>
         </div>
